@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    cout << 123;
+    cout << 1234;
     return 0;
 }
